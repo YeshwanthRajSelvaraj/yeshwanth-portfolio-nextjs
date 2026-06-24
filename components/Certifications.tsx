@@ -12,7 +12,7 @@ import {
   Award,
   CheckCircle2,
 } from "lucide-react";
-import { certificationGroups, certificationStats } from "@/lib/data";
+import { certificationGroups, certificationStats, profile } from "@/lib/data";
 import type { CertificationGroup } from "@/lib/data";
 
 const categoryMeta: Record<
@@ -265,13 +265,26 @@ export default function Certifications() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="cert-footer-note mt-12"
+          className="cert-footer-note mt-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
         >
-          <BadgeCheck size={16} className="text-signal shrink-0" />
-          <p>
-            All certifications are professionally issued, verified credentials.
-            No self-reported ratings, progress bars, or arbitrary skill scores.
-          </p>
+          <div className="flex gap-2">
+            <BadgeCheck size={16} className="text-signal shrink-0 mt-1" />
+            <p>
+              All certifications are professionally issued, verified credentials.
+              No self-reported ratings, progress bars, or arbitrary skill scores.
+            </p>
+          </div>
+          
+          <a
+            href={profile.credly}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex shrink-0 items-center gap-2 rounded-xl border hairline bg-panel/40 px-4 py-3 font-mono text-xs uppercase tracking-wider text-parchment transition-colors hover:border-signal hover:bg-signal/10"
+          >
+            <Award size={16} className="text-signal" />
+            <span>View and verify on Credly</span>
+            <ExternalLink size={14} className="ml-1 opacity-50 transition-opacity group-hover:opacity-100" />
+          </a>
         </motion.div>
       </div>
     </section>
