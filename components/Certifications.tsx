@@ -120,7 +120,7 @@ export default function Certifications() {
           <h2 className="section-heading">Verified credentials</h2>
           <p className="section-subheading max-w-md">
             Professional certifications across cloud, AI, cybersecurity, and
-            foundational computer science — verified and issued by industry
+            foundational computer science, verified and issued by industry
             leaders.
           </p>
         </div>
