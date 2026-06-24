@@ -1,8 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FlaskConical, Trophy, Users, BookOpen } from "lucide-react";
-import { achievements } from "@/lib/data";
+import { FlaskConical, Trophy, Users, BookOpen, Linkedin, ExternalLink } from "lucide-react";
+import { achievements, profile } from "@/lib/data";
 
 const icons = [Trophy, Users, BookOpen, FlaskConical];
 
@@ -32,15 +32,30 @@ export default function Achievements() {
             );
           })}
         </div>
-        <div className="mt-12 text-center sm:text-left">
-          <p className="font-mono text-xs text-slatedim uppercase tracking-wider">
-            For more achievements and national-level tech events winnings, check my{" "}
-            <a href="https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248/" target="_blank" rel="noopener noreferrer" className="text-signal hover:underline">
-              LinkedIn
-            </a>
-            .
-          </p>
-        </div>
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          className="mt-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-slate"
+        >
+          <div className="flex gap-2 items-center">
+            <Trophy size={16} className="text-signal shrink-0" />
+            <p>
+              For more achievements and national-level tech events winnings, check my LinkedIn.
+            </p>
+          </div>
+          
+          <a
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex shrink-0 items-center gap-2 rounded-xl border hairline bg-panel/40 px-4 py-3 font-mono text-xs uppercase tracking-wider text-parchment transition-colors hover:border-signal hover:bg-signal/10"
+          >
+            <Linkedin size={16} className="text-signal" />
+            <span>View on LinkedIn</span>
+            <ExternalLink size={14} className="ml-1 opacity-50 transition-opacity group-hover:opacity-100" />
+          </a>
+        </motion.div>
       </div>
     </section>
   );
