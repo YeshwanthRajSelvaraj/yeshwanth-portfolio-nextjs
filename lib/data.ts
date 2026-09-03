@@ -459,13 +459,21 @@ export const skills = {
     "VS Code",
     "Figma",
   ],
+  "Open Science & Research": [
+    "Open Code",
+    "Open Data",
+    "Open Results",
+    "Open Science",
+    "Open Tools and Resources",
+    "Ethos of Open Science",
+  ],
 };
 
 export const engineeringImpact = {
   projectsBuilt: 6,
   researchPapers: 2,
   internships: 3,
-  certifications: 20,
+  certifications: 22,
 };
 
 export type Certification = {
@@ -486,14 +494,37 @@ export type CertificationGroup = {
 };
 
 export const certificationStats = {
-  total: 20,
+  total: 22,
   security: 11,
   cloud: 3,
   ai: 4,
-  dsa: 2,
+  dsa: 4,
 };
 
 export const certificationGroups: CertificationGroup[] = [
+  {
+    issuer: "NASA Open Science",
+    issuerShort: "NASA",
+    color: "#0B3D91",
+    certs: [
+      {
+        name: "NASA Open Science 101",
+        issuer: "NASA Open Science",
+        issuerShort: "NASA",
+        category: "dsa",
+        year: "August 2026",
+        credentialId: "c0b0955d-b7ad-4ce1-87f8-372dd9d3cb2f",
+      },
+      {
+        name: "NASA Open Science Essentials",
+        issuer: "NASA Open Science",
+        issuerShort: "NASA",
+        category: "dsa",
+        year: "August 2026",
+        credentialId: "8d7763b3-02d5-4029-bede-f6a30e244865",
+      },
+    ],
+  },
   {
     issuer: "INE Security",
     issuerShort: "INE",
