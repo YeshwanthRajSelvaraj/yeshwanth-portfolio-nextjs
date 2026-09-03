@@ -1,13 +1,14 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CheckCircle2, Clock, Microscope } from "lucide-react";
+import { CheckCircle2, Clock, Microscope, ArrowUpRight, ExternalLink } from "lucide-react";
 import { activeResearch, publication } from "@/lib/data";
 
 function ResearchCard({
   label,
   venue,
   title,
+  link,
   abstract,
   areas,
   status,
@@ -18,6 +19,7 @@ function ResearchCard({
   label: string;
   venue?: string;
   title: string;
+  link?: string;
   abstract: string;
   areas?: string[];
   status?: string[];
@@ -33,7 +35,21 @@ function ResearchCard({
       transition={{ delay }}
       className="premium-card rounded-2xl p-7 sm:p-9"
     >
-      <p className="eyebrow">{label}</p>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="eyebrow">{label}</p>
+        {link && (
+          <a
+            href={link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex items-center gap-1.5 rounded-full border border-ok/30 bg-ok/10 px-3 py-1 font-mono text-[0.65rem] uppercase tracking-wider text-ok transition hover:border-ok hover:bg-ok/20"
+          >
+            <span>Read on IEEE Xplore</span>
+            <ExternalLink size={12} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </a>
+        )}
+      </div>
+
       {venue && (
         <p className="mt-4 flex items-center gap-2 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-ok">
           <CheckCircle2 size={14} />
@@ -50,7 +66,19 @@ function ResearchCard({
         </div>
       )}
       <h3 className="mt-5 max-w-3xl font-display text-xl font-semibold leading-snug text-parchment sm:text-2xl">
-        {title}
+        {link ? (
+          <a
+            href={link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex items-center gap-2 hover:text-signal transition-colors"
+          >
+            <span>{title}</span>
+            <ArrowUpRight size={18} className="shrink-0 text-signal opacity-80 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          </a>
+        ) : (
+          title
+        )}
       </h3>
       <p className="section-subheading mt-4 max-w-3xl">{abstract}</p>
 
@@ -149,6 +177,7 @@ export default function Research() {
             label={publication.label}
             venue={publication.venue}
             title={publication.title}
+            link={publication.link}
             abstract={publication.abstract}
             metrics={publication.metrics}
             delay={0.08}
@@ -158,3 +187,4 @@ export default function Research() {
     </section>
   );
 }
+
