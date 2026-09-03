@@ -8,6 +8,7 @@ import ProfilePortrait from "@/components/ProfilePortrait";
 import SocialLink from "@/components/ui/SocialLink";
 import ResumeButton from "@/components/ui/ResumeButton";
 import { Github, Linkedin, Mail, Award } from "lucide-react";
+import LeetCodeIcon from "@/components/ui/LeetCodeIcon";
 
 import { AnimatePresence } from "framer-motion";
 
@@ -116,6 +117,7 @@ export default function Hero() {
             <div className="flex items-center gap-1 pl-2">
               <SocialLink icon={Github} href={profile.github} label="GitHub" />
               <SocialLink icon={Linkedin} href={profile.linkedin} label="LinkedIn" />
+              <SocialLink icon={LeetCodeIcon} href={profile.leetcode} label="LeetCode" />
               <SocialLink icon={Mail} href={`mailto:${profile.email}`} label="Email" external={false} />
               <SocialLink icon={Award} href={profile.credly} label="Credly" />
             </div>

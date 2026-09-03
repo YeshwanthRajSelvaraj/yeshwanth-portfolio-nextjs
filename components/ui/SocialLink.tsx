@@ -1,9 +1,12 @@
 "use client";
 
+import React from "react";
 import type { LucideIcon } from "lucide-react";
 
+type IconComponent = LucideIcon | React.ComponentType<{ size?: number; className?: string }>;
+
 type SocialLinkProps = {
-  icon: LucideIcon;
+  icon: IconComponent;
   href: string;
   label: string;
   external?: boolean;

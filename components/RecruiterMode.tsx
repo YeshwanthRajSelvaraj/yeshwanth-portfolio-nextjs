@@ -95,6 +95,32 @@ export default function RecruiterMode() {
                   </h3>
                   <p className="mt-1 text-sm text-signal">{recruiterSummary.headline}</p>
                   <p className="mt-3 text-sm leading-relaxed text-slate">{profile.location}</p>
+                  <div className="mt-3 flex flex-wrap items-center gap-2">
+                    <a
+                      href={profile.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-md border border-hairline px-2.5 py-1 font-mono text-[0.62rem] text-slatedim hover:text-parchment hover:border-signal transition"
+                    >
+                      GitHub ↗
+                    </a>
+                    <a
+                      href={profile.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-md border border-hairline px-2.5 py-1 font-mono text-[0.62rem] text-slatedim hover:text-parchment hover:border-signal transition"
+                    >
+                      LinkedIn ↗
+                    </a>
+                    <a
+                      href={profile.leetcode}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-md border border-ok/30 bg-ok/10 px-2.5 py-1 font-mono text-[0.62rem] text-ok hover:text-parchment hover:border-ok transition"
+                    >
+                      LeetCode (100+) ↗
+                    </a>
+                  </div>
                 </div>
 
                 <div>

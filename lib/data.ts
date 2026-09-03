@@ -11,6 +11,7 @@ export const profile = {
   phone: "+91 8122995972",
   github: "https://github.com/yeshwanthrajselvaraj",
   linkedin: "https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248/",
+  leetcode: "https://leetcode.com/u/yeshwanthrajselvaraj/",
   credly: "https://www.credly.com/users/yeshwanth-raj-selvaraj",
   scholar: "https://scholar.google.com",
   resumeUrl: "/resume.pdf",
@@ -740,6 +741,8 @@ export const achievements = [
     title: "LeetCode & Competitive DSA Problem Solving",
     detail:
       "Solved 100+ problems on LeetCode across DSA, graphs, dynamic programming, trees, and greedy algorithms, with hands-on mastery in secure coding and OWASP Top 10 vulnerability remediation.",
+    link: "https://leetcode.com/u/yeshwanthrajselvaraj/",
+    linkText: "View LeetCode Profile",
   },
   {
     title: "Finalist — Punjab National Bank (PNB) Hackathon",

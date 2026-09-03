@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Award, Github, Linkedin, Mail, Phone, Send } from "lucide-react";
 import { profile } from "@/lib/data";
 import SocialLink from "@/components/ui/SocialLink";
+import LeetCodeIcon from "@/components/ui/LeetCodeIcon";
 
 export default function Contact() {
   const [sent, setSent] = useState(false);
@@ -41,6 +42,13 @@ export default function Contact() {
       label: "LinkedIn Profile",
       href: profile.linkedin,
       tooltip: "View LinkedIn",
+      external: true,
+    },
+    {
+      icon: LeetCodeIcon,
+      label: "LeetCode (100+ Solved)",
+      href: profile.leetcode,
+      tooltip: "View LeetCode Profile",
       external: true,
     },
     {
@@ -84,6 +92,7 @@ export default function Contact() {
               <SocialLink icon={Mail} href={`mailto:${profile.email}`} label="Email" external={false} />
               <SocialLink icon={Phone} href={`tel:${profile.phone.replace(/\s/g, "")}`} label="Phone" external={false} />
               <SocialLink icon={Linkedin} href={profile.linkedin} label="LinkedIn" />
+              <SocialLink icon={LeetCodeIcon} href={profile.leetcode} label="LeetCode" />
               <SocialLink icon={Github} href={profile.github} label="GitHub" />
               <SocialLink icon={Award} href={profile.credly} label="Credly" />
             </div>
