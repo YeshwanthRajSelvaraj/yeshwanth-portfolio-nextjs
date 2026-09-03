@@ -492,7 +492,7 @@ export const certificationGroups: CertificationGroup[] = [
         issuer: "INE Security",
         issuerShort: "INE",
         category: "security",
-        year: "2025",
+        year: "August 2026",
       },
     ],
   },
