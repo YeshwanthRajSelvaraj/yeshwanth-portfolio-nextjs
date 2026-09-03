@@ -191,6 +191,17 @@ export const publication = {
     "Gradient Boosting-Based Framework for Alzheimer's Disease Prediction Using Clinical and Lifestyle Data",
   venue: "Published in IEEE Xplore – ICPC2T 2026, NIT Raipur",
   link: "https://ieeexplore.ieee.org/document/11646411",
+  documentId: "11646411",
+  publisher: "IEEE Xplore",
+  conference: "ICPC2T 2026 (NIT Raipur)",
+  areas: [
+    "Gradient Boosting",
+    "XGBoost & LightGBM",
+    "SHAP Explainability",
+    "Ensemble Learning",
+    "Healthcare AI",
+    "Clinical Data Analysis",
+  ],
   abstract:
     "Designed an interpretable ensemble ML pipeline using XGBoost and LightGBM on 2,149 patient records spanning 35 clinical, cognitive, and lifestyle features. Achieved 95.35% accuracy and 0.948 ROC-AUC through ensemble learning and stratified cross-validation, applying SHAP to interpret key predictive features including MMSE, ADL, and Functional Assessment scores.",
   metrics: [
