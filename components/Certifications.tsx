@@ -239,11 +239,6 @@ export default function Certifications() {
                           <span className="cert-item-category">
                             {categoryMeta[cert.category]?.label || cert.category}
                           </span>
-                          {cert.credentialId && (
-                            <span className="cert-item-id font-mono text-[0.6rem] text-slatedim">
-                              ID: {cert.credentialId}
-                            </span>
-                          )}
                         </div>
                       </div>
                       {cert.verifyUrl && (

@@ -514,7 +514,6 @@ export const certificationGroups: CertificationGroup[] = [
         issuerShort: "NASA",
         category: "dsa",
         year: "August 2026",
-        credentialId: "c0b0955d-b7ad-4ce1-87f8-372dd9d3cb2f",
       },
       {
         name: "NASA Open Science Essentials",
@@ -522,7 +521,6 @@ export const certificationGroups: CertificationGroup[] = [
         issuerShort: "NASA",
         category: "dsa",
         year: "August 2026",
-        credentialId: "8d7763b3-02d5-4029-bede-f6a30e244865",
       },
     ],
   },
