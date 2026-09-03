@@ -2,9 +2,9 @@ export const profile = {
   name: "Yeshwanth Raj Selvaraj",
   roles: [
     "AI Research Engineer",
+    "Cloud Security Researcher",
     "Quantum Computing Researcher",
-    "Cloud Security Engineer",
-    "ML Systems Researcher",
+    "ML Systems Engineer",
   ],
   location: "Chennai, India",
   email: "yeshselva1@gmail.com",
@@ -16,9 +16,9 @@ export const profile = {
   resumeUrl: "/resume.pdf",
   resumeFilename: "Yeshwanth_Raj_Selvaraj_Resume.pdf",
   bio:
-    "I work at the intersection of machine learning, quantum computing, and offensive security, building systems that learn and analyzing systems that have not yet learned to defend themselves. My research spans quantum error mitigation on commercial QaaS platforms, reinforcement learning for autonomous security assessment, and graph-based threat detection across multi-cloud environments.",
+    "Computer Science Engineering student (Cyber Security) with strong software engineering fundamentals and expertise in Python, Java, C++, Go, and JavaScript. Experienced in building AI/ML systems, LLM-driven applications, cloud-native platforms, and secure backend services using AWS, Kubernetes (EKS), Docker, and Terraform.",
   goals:
-    "Long term, I aim to build research-grade systems that close the gap between AI capability and AI security: autonomous red-teaming, verifiable defense, and infrastructure that anticipates attack rather than reacting to it.",
+    "Strong foundation in scalable system design, DevSecOps, VAPT, threat modeling, and MITRE ATT&CK. Author of a peer-reviewed ML publication in IEEE Xplore, multi-hackathon winner, and active researcher in Quantum Machine Learning (QML) and Post-Quantum Cryptography (PQC).",
 };
 
 export type EducationEntry = {
@@ -55,22 +55,22 @@ export const educationEntries: EducationEntry[] = [
       "Artificial Intelligence",
       "Machine Learning",
       "Deep Learning",
-      "Cyber Security",
-      "Cloud Computing",
+      "Cyber Security & VAPT",
+      "Cloud Infrastructure & DevSecOps",
       "Data Structures & Algorithms",
       "Distributed Systems",
       "Computer Networks",
-      "Operating Systems",
+      "Operating Systems & eBPF",
       "Software Engineering",
-      "Quantum Computing",
+      "Quantum Machine Learning & PQC",
     ],
     highlights: [
-      "Active Research Contributor",
-      "Publication Accepted at ICPC2T 2026, NIT Raipur",
+      "Author of Peer-Reviewed ML Publication Published in IEEE Xplore (ICPC2T 2026, NIT Raipur)",
       "Ongoing Research in Quantum Error Mitigation and Quantum Cloud Computing",
-      "Multiple Industry Certifications in AI, Cloud, and Cyber Security",
-      "Club Coordinator, AMIGOS Amrita Game Development Club",
-      "Hackathon Winner",
+      "eJPT (Junior Penetration Tester) & Multi-Cloud Industry Certifications",
+      "First Prize Winner, Infineon Technologies Hackathon (DSA Track)",
+      "Club Coordinator, AMIGOS Amrita Game Development Club (Nov 2023 – Nov 2025)",
+      "Solved 100+ LeetCode DSA Problems & Hands-on OWASP Top 10 Mastery",
     ],
   },
   {
@@ -112,57 +112,53 @@ export const educationEntries: EducationEntry[] = [
 // Backward-compatible export
 export const education = {
   degree: "B.Tech, Computer Science and Engineering (Cyber Security)",
-  school: "Amrita Vishwa Vidyapeetham",
-  period: "2023 to 2027 (Expected)",
+  school: "Amrita Vishwa Vidyapeetham, Chennai",
+  period: "08/2023 – 08/2027 (Currently in 7th Semester)",
 };
 
 export const experience = [
   {
     role: "Cloud Security Research Engineer",
     org: "Zepto Marketplace Private Limited",
-    period: "Current",
+    period: "06/2026 – 08/2026",
+    mode: "Bengaluru, Karnataka, India (On-site)",
     points: [
-      "Researching multi-cloud IAM threat surfaces and forensic detection pipelines at production scale.",
-      "Mapping adversarial cloud behaviors against the MITRE ATT&CK framework to harden access-control policy.",
-    ],
-  },
-  {
-    role: "AI Intern",
-    org: "Infosys Springboard",
-    period: "Current",
-    mode: "Remote Internship",
-    points: [
-      "Built and evaluated applied ML pipelines across structured and unstructured datasets.",
-      "Completed Infosys applied AI curriculum with hands-on model deployment exercises.",
+      "Researching and analyzing cloud security architectures across AWS, Kubernetes (EKS), and cloud-native environments, with a focus on Zero Trust and defense-in-depth security models.",
+      "Conducting threat modeling, vulnerability assessments, and attack surface analysis to identify and mitigate risks across cloud infrastructure and containerized applications.",
+      "Evaluating IAM frameworks, VPC security configurations, WAF policies, and Kubernetes security controls to strengthen enterprise security posture.",
+      "Investigating security automation, cloud threat detection, and incident response strategies, gaining hands-on exposure to modern cloud security operations and risk management practices.",
     ],
   },
   {
     role: "AI & Cloud Services Intern",
     org: "VINSINFO",
-    period: "Prior",
+    period: "02/2026 – 05/2026",
+    mode: "Chennai, Tamil Nadu, India (Hybrid)",
     points: [
-      "Delivered cloud-integrated AI service prototypes across AWS-backed infrastructure.",
-      "Supported applied ML feature work alongside cloud provisioning and deployment tasks.",
+      "Deployed and operated cloud-native applications on AWS using Docker and Kubernetes (EKS), ensuring high availability and scalable container orchestration.",
+      "Engineered secure cloud infrastructure with AWS VPC segmentation, IAM least-privilege policies, and AWS WAF, aligned with cloud security best practices.",
+      "Built serverless, event-driven workflows using AWS Lambda and API Gateway for automated backend processing.",
     ],
   },
   {
     role: "Software Development Intern",
     org: "Goklyn Pvt. Ltd.",
-    period: "Prior",
+    period: "09/2025 – 12/2025",
+    mode: "Internship",
     points: [
-      "Shipped production features across the software development lifecycle.",
-      "Collaborated within an agile engineering team on full-stack delivery.",
+      "Built and optimized full-stack web applications using React.js, Node.js, JavaScript, and Python, improving performance and reliability.",
+      "Strengthened debugging, testing, and version-control workflows via GitHub-based collaborative development.",
+      "Implemented UI/UX components from Figma specifications, ensuring design-to-code fidelity.",
     ],
   },
 ];
 
 export const careerTimeline = [
   { year: "2023", title: "Started B.Tech CSE (Cyber Security)", org: "Amrita Vishwa Vidyapeetham", type: "education" },
-  { year: "2024", title: "Software Development Intern", org: "Goklyn Pvt. Ltd.", type: "internship" },
-  { year: "2024", title: "AI & Cloud Services Intern", org: "VINSINFO", type: "internship" },
-  { year: "2025", title: "AI Intern", org: "Infosys Springboard", type: "internship" },
-  { year: "2025", title: "Cloud Security Research Engineer", org: "Zepto Marketplace", type: "research" },
-  { year: "2026", title: "Quantum Error Mitigation Research", org: "Independent Research", type: "research" },
+  { year: "2025", title: "Software Development Intern", org: "Goklyn Pvt. Ltd.", type: "internship" },
+  { year: "2026", title: "AI & Cloud Services Intern", org: "VINSINFO", type: "internship" },
+  { year: "2026", title: "Cloud Security Research Engineer", org: "Zepto Marketplace", type: "research" },
+  { year: "2026", title: "Published Research in IEEE Xplore", org: "ICPC2T 2026, NIT Raipur", type: "research" },
 ];
 
 export const activeResearch = {
@@ -193,86 +189,88 @@ export const publication = {
   label: "Published Research",
   title:
     "Gradient Boosting-Based Framework for Alzheimer's Disease Prediction Using Clinical and Lifestyle Data",
-  venue: "Accepted at ICPC2T 2026",
+  venue: "Published in IEEE Xplore – ICPC2T 2026, NIT Raipur",
   abstract:
-    "A gradient-boosted ensemble framework predicting Alzheimer's disease risk from combined clinical and lifestyle features, engineered for interpretability alongside predictive performance.",
+    "Designed an interpretable ensemble ML pipeline using XGBoost and LightGBM on 2,149 patient records spanning 35 clinical, cognitive, and lifestyle features. Achieved 95.35% accuracy and 0.948 ROC-AUC through ensemble learning and stratified cross-validation, applying SHAP to interpret key predictive features including MMSE, ADL, and Functional Assessment scores.",
   metrics: [
     { label: "Accuracy", value: "95.35%" },
     { label: "ROC-AUC", value: "0.948" },
+    { label: "Dataset Size", value: "2,149 Records" },
+    { label: "Features", value: "35 Attributes" },
   ],
 };
 
 export const researchInterests = [
-  "Quantum Computing",
+  "Quantum Machine Learning (QML)",
+  "Post-Quantum Cryptography (PQC)",
+  "Cloud Security & DevSecOps",
+  "Zero Trust Architecture",
+  "Graph Neural Networks (GNNs)",
+  "Reinforcement Learning (RL)",
+  "Dynamic Malware Analysis",
+  "Network Forensics & eBPF",
+  "Large Language Models (LLMs)",
   "Quantum Error Mitigation",
-  "Artificial Intelligence",
-  "Machine Learning",
-  "Reinforcement Learning",
-  "Graph Neural Networks",
-  "Cloud Security",
-  "NISQ Systems",
-  "Post-Quantum Cryptography",
-  "AI-Assisted Optimization",
 ];
 
 export const projects = [
   {
     id: "p01",
-    name: "Autonomous Adversarial Security Assessment System",
-    tag: "Reinforcement Learning, GANs, VAPT",
+    name: "Autonomous Adversarial Security Assessment System for VAPT",
+    tag: "AI-Driven VAPT · Digital Twin Framework",
     description:
-      "A digital-twin-based Vulnerability Assessment and Penetration Testing framework where a reinforcement learning agent probes a simulated replica of production infrastructure, while a GAN-based detector flags anomalous traffic generated by the agent's exploration in real time.",
-    stack: ["PyTorch", "RL", "GANs", "Digital Twin", "Python"],
+      "Engineered a digital twin-based platform enabling production-safe vulnerability discovery, attack simulation, and exploit validation without risking live infrastructure. Automated end-to-end vulnerability scanning and findings correlation via FastAPI with OWASP ZAP, Nuclei, and Metasploit. Applied DQN-based Reinforcement Learning to discover multi-stage attack paths and GANs for zero-day anomaly detection with ELK Stack monitoring.",
+    stack: ["Python", "FastAPI", "OWASP ZAP", "Nuclei", "Metasploit", "Docker", "Kubernetes", "DQN", "GANs", "ELK Stack", "DevSecOps"],
     github: "https://github.com/yeshwanthrajselvaraj",
     demo: "#",
   },
   {
     id: "p02",
-    name: "Cloud IAM Forensics Framework",
-    tag: "Multi-Cloud, Threat Detection",
+    name: "Cloud IAM Forensics Framework for Threat Detection",
+    tag: "Cloud Security & Digital Forensics",
     description:
-      "A forensics framework correlating identity and access events across multi-cloud environments, mapping detected behaviors directly onto MITRE ATT&CK tactics to accelerate incident triage.",
-    stack: ["AWS", "Python", "MITRE ATT&CK", "Graph Analysis"],
+      "Built a multi-cloud IAM forensic framework spanning AWS, Azure, and GCP to detect identity-based threats, privilege misuse, and misconfigurations at scale. Combined graph analytics with ML-based threat classification, mapping detected behaviors directly to the MITRE ATT&CK framework and generating automated forensic reports.",
+    stack: ["Python", "Flask", "Scikit-learn", "NetworkX", "AWS CloudTrail", "Azure Logs", "GCP Audit Logs"],
     github: "https://github.com/yeshwanthrajselvaraj",
     demo: "#",
   },
   {
     id: "p03",
-    name: "TorViz",
-    tag: "Network Forensics, Deanonymization",
+    name: "TorViz – Tor & VPN Traffic Deanonymization Engine",
+    tag: "Network Forensics & Intelligence Platform",
     description:
-      "A research platform for analyzing and visualizing Tor and VPN traffic patterns to study deanonymization techniques and strengthen network forensic tooling.",
-    stack: ["Python", "Wireshark", "Network Analysis", "Visualization"],
+      "Developed a network forensics platform for deep packet inspection (DPI) and analysis of Tor, VPN, and encrypted traffic using NetFlow/IPFIX and PCAP processing. Implemented JA3 TLS fingerprinting, eBPF-based traffic attribution, and C2 channel detection for real-time forensic monitoring and adversary identification.",
+    stack: ["Python", "FastAPI", "React.js", "Scapy", "eBPF", "NetFlow/IPFIX", "JA3", "Docker", "Linux"],
     github: "https://github.com/yeshwanthrajselvaraj",
     demo: "#",
   },
   {
     id: "p04",
-    name: "Multi-Agent Reinforcement Learning Warehouse System",
-    tag: "MARL, Robotics Simulation",
+    name: "Behavioral Malware Intelligence using LLMs and API Graph Analytics",
+    tag: "Cybersecurity Research · Dynamic Malware Analysis",
     description:
-      "A simulated warehouse environment where cooperating agents learn coordinated picking and routing policies under shared reward structures and resource contention.",
-    stack: ["Python", "Multi-Agent RL", "Simulation"],
+      "Developed a dynamic malware detection framework using Heterogeneous Graph Transformers (HGT), LLMs, and Retrieval-Augmented Generation (RAG). Built a ~100K-record Behavioral Malware Knowledge Dataset (BMKD) with MITRE ATT&CK enrichment and sandbox behavioral analysis, alongside a FAISS-based retrieval pipeline with SHAP explainability benchmarked against GCN, GAT, and GraphSAGE.",
+    stack: ["Python", "PyTorch", "PyTorch Geometric", "HGT", "FAISS", "RAG", "SHAP", "MITRE ATT&CK"],
     github: "https://github.com/yeshwanthrajselvaraj",
     demo: "#",
   },
   {
     id: "p05",
-    name: "AI-Driven LEO Satellite Mesh Routing Platform",
-    tag: "Graph Neural Networks, Networking",
+    name: "AI-Driven LEO Satellite Mesh Routing & Space Edge Computing",
+    tag: "Graph ML · Networking · Edge Computing",
     description:
-      "A learned routing layer for low-earth-orbit satellite mesh networks, using graph neural networks to predict optimal hop paths under constantly shifting topology.",
-    stack: ["GNNs", "Python", "Network Simulation"],
+      "Designed a software-defined networking (SDN) platform for dynamic, fault-tolerant routing across Low Earth Orbit (LEO) satellite constellations. Built a large-scale orbital simulation framework and applied Temporal GCNs for traffic prediction, congestion forecasting, and route optimization.",
+    stack: ["Go", "Python", "PyTorch Geometric", "Temporal GCNs", "GNNs", "Docker", "WebSockets", "Distributed Systems", "Edge Computing"],
     github: "https://github.com/yeshwanthrajselvaraj",
     demo: "#",
   },
   {
     id: "p06",
-    name: "Agentic AI Job Intelligence & Automation Platform",
-    tag: "Agentic AI, NLP, Automation",
+    name: "AI-Driven Job Intelligence & Automation Platform",
+    tag: "Applied AI · Automation Systems",
     description:
-      "An agentic AI platform that parses job market signals, orchestrates multi-step application workflows, and automates intelligence gathering through autonomous agent pipelines.",
-    stack: ["Agentic AI", "NLP", "Python", "Automation", "LLMs"],
+      "Built an LLM-powered platform for automated resume parsing, skill extraction, and role-suitability scoring. Automated job discovery workflows end-to-end using secure authentication, browser automation (Playwright), and intelligent web data extraction.",
+    stack: ["Python", "Playwright", "LangChain", "Streamlit", "LLMs"],
     github: "https://github.com/yeshwanthrajselvaraj",
     demo: "#",
   },
@@ -282,56 +280,56 @@ export const capabilityClusters = [
   {
     id: "ai",
     label: "Artificial Intelligence",
-    skills: ["Deep Learning", "LLMs", "NLP", "Computer Vision", "Generative AI"],
+    skills: ["Deep Learning", "LLMs", "NLP", "Computer Vision", "GenAI", "Multi-Agent Systems"],
     x: 22,
     y: 18,
   },
   {
     id: "ml",
     label: "Machine Learning",
-    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "Reinforcement Learning", "GNNs"],
+    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "RL", "GNNs", "XGBoost", "LightGBM", "SHAP"],
     x: 50,
     y: 12,
   },
   {
     id: "cloud",
-    label: "Cloud Engineering",
-    skills: ["AWS", "Docker", "Kubernetes", "Terraform", "Multi-Cloud"],
+    label: "Cloud & DevOps",
+    skills: ["AWS", "Docker", "Kubernetes (EKS)", "Terraform", "CI/CD", "Zero Trust"],
     x: 78,
     y: 22,
   },
   {
     id: "security",
     label: "Cybersecurity",
-    skills: ["Threat Modeling", "VAPT", "Forensics", "MITRE ATT&CK", "DevSecOps"],
+    skills: ["eJPT", "VAPT", "OWASP ZAP", "MITRE ATT&CK", "eBPF", "DevSecOps", "Threat Detection"],
     x: 85,
     y: 52,
   },
   {
     id: "quantum",
-    label: "Quantum Computing",
-    skills: ["Qiskit", "Error Mitigation", "NISQ Systems", "QaaS Platforms"],
+    label: "Quantum & Security",
+    skills: ["QML", "PQC", "Error Mitigation", "NISQ Systems", "Qiskit"],
     x: 15,
     y: 52,
   },
   {
     id: "software",
     label: "Software Engineering",
-    skills: ["Python", "Java", "C++", "Go", "JavaScript", "System Design"],
+    skills: ["Python", "Java", "C++", "Go", "JavaScript", "SQL", "FastAPI", "React.js"],
     x: 35,
     y: 78,
   },
   {
     id: "distributed",
     label: "Distributed Systems",
-    skills: ["Microservices", "Event-Driven", "Cloud Native", "Networking"],
+    skills: ["Microservices", "Event-Driven", "ELK Stack", "Networking", "WebSockets"],
     x: 62,
     y: 78,
   },
   {
     id: "dsa",
-    label: "DSA",
-    skills: ["Dynamic Programming", "Graph Algorithms", "Greedy", "Backtracking", "Trees"],
+    label: "DSA & Problem Solving",
+    skills: ["Graphs", "Dynamic Programming", "Dijkstra", "Trees", "LeetCode 100+"],
     x: 68,
     y: 48,
   },
@@ -353,62 +351,109 @@ export const capabilityConnections: [string, string][] = [
 
 export const expertiseAreas = [
   {
-    title: "Research Engineering",
-    description: "Design and evaluation of ML and quantum systems with reproducible methodology and rigorous benchmarking.",
-    topics: ["Quantum Error Mitigation", "Applied ML", "Graph Neural Networks", "Reinforcement Learning"],
+    title: "AI/ML & Research Systems",
+    description: "Design and evaluation of deep learning, reinforcement learning, and GNN pipelines with reproducible methodology and empirical rigor.",
+    topics: ["Graph Neural Networks", "LLMs & RAG", "Reinforcement Learning", "Quantum Machine Learning", "SHAP Explainability"],
   },
   {
-    title: "Cloud & Security",
-    description: "Production-scale security research across multi-cloud environments and adversarial threat modeling.",
-    topics: ["IAM Forensics", "MITRE ATT&CK", "Multi-Cloud", "Threat Detection"],
+    title: "Cloud Security & DevSecOps",
+    description: "Enterprise security architecture across AWS, Kubernetes (EKS), Zero Trust models, and automated adversarial threat detection.",
+    topics: ["VAPT & Threat Modeling", "IAM Forensics", "MITRE ATT&CK", "eBPF & Network DPI", "Zero Trust Architecture"],
   },
   {
-    title: "Algorithms & Systems",
-    description: "Strong foundations in data structures, algorithms, and systems design for research-grade engineering.",
-    topics: ["Dynamic Programming", "Graph Algorithms", "Distributed Systems", "System Architecture"],
+    title: "Algorithms & Scalable Backends",
+    description: "Strong foundations in data structures, algorithms, and microservices for production-grade, fault-tolerant systems.",
+    topics: ["FastAPI & Microservices", "Graph Algorithms", "Distributed Systems", "Kubernetes & Docker", "Event-Driven Workflows"],
   },
 ];
 
 export const skills = {
-  Programming: ["Python", "Java", "C++", "JavaScript", "SQL", "Go"],
-  "AI / ML": [
+  "Programming Languages": ["Python", "Java", "C++", "Go", "JavaScript", "SQL", "C"],
+  "AI/ML & Data Science": [
+    "GenAI",
+    "LLMs",
+    "Deep Learning",
+    "Reinforcement Learning",
+    "NLP",
+    "Computer Vision",
+    "GNNs",
+    "Multi-Agent Systems",
+    "XGBoost",
+    "LightGBM",
+    "CNNs",
+    "RNNs",
+    "SHAP",
+    "GANs",
+  ],
+  "Frameworks & Libraries": [
     "PyTorch",
     "TensorFlow",
+    "FastAPI",
+    "Flask",
+    "LangChain",
+    "Ray RLlib",
+    "vLLM",
+    "NumPy",
+    "Pandas",
     "Scikit-learn",
-    "NLP",
-    "LLMs",
-    "Computer Vision",
-    "Reinforcement Learning",
-    "Graph Neural Networks",
   ],
-  "Data Structures & Algorithms": [
-    "Dynamic Programming",
-    "Graph Algorithms",
-    "Greedy Methods",
-    "Backtracking",
-    "Binary Search",
-    "Tree Traversals",
-    "Sliding Window",
-    "Union-Find",
+  "Cloud, DevOps & MLOps": [
+    "AWS (EC2, Lambda, API Gateway, IAM, VPC, WAF, CloudTrail)",
+    "Docker",
+    "Kubernetes (EKS)",
+    "Terraform",
+    "CI/CD",
+    "Zero Trust Architecture",
   ],
-  Cloud: ["AWS", "Docker", "Kubernetes", "Terraform"],
-  Cybersecurity: [
+  "Cybersecurity & Security Tools": [
+    "eJPT",
     "OWASP ZAP",
-    "Burp Suite",
+    "Nuclei",
     "Metasploit",
+    "Burp Suite",
     "Wireshark",
     "Nmap",
     "Kali Linux",
-    "Threat Modeling",
+    "VAPT",
     "DevSecOps",
+    "Threat Detection",
+    "Network Forensics",
+    "MITRE ATT&CK",
+    "eBPF",
+  ],
+  "Databases & Analytics": [
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "ELK Stack",
+    "ETL Pipelines",
+    "Tableau",
+    "Power BI",
+  ],
+  "Web & Developer Tools": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "HTML5",
+    "CSS3",
+    "REST APIs",
+    "Linux",
+    "Git",
+    "GitHub",
+    "Bash",
+    "Playwright",
+    "Streamlit",
+    "Android Studio",
+    "VS Code",
+    "Figma",
   ],
 };
 
 export const engineeringImpact = {
   projectsBuilt: 6,
   researchPapers: 2,
-  internships: 4,
-  certifications: 18,
+  internships: 3,
+  certifications: 20,
 };
 
 export type Certification = {
@@ -429,38 +474,24 @@ export type CertificationGroup = {
 };
 
 export const certificationStats = {
-  total: 18,
+  total: 20,
+  security: 11,
   cloud: 3,
-  ai: 3,
-  security: 9,
-  dsa: 3,
+  ai: 4,
+  dsa: 2,
 };
 
 export const certificationGroups: CertificationGroup[] = [
   {
-    issuer: "Infosys Springboard",
-    issuerShort: "Infosys",
-    color: "#007CC3",
+    issuer: "INE Security",
+    issuerShort: "INE",
+    color: "#E11D48",
     certs: [
       {
-        name: "Artificial Intelligence",
-        issuer: "Infosys Springboard",
-        issuerShort: "Infosys",
-        category: "ai",
-        year: "2025",
-      },
-      {
-        name: "Machine Learning",
-        issuer: "Infosys Springboard",
-        issuerShort: "Infosys",
-        category: "ai",
-        year: "2025",
-      },
-      {
-        name: "Generative AI",
-        issuer: "Infosys Springboard",
-        issuerShort: "Infosys",
-        category: "ai",
+        name: "eJPT (Junior Penetration Tester)",
+        issuer: "INE Security",
+        issuerShort: "INE",
+        category: "security",
         year: "2025",
       },
     ],
@@ -478,18 +509,81 @@ export const certificationGroups: CertificationGroup[] = [
         year: "2025",
       },
       {
-        name: "Generative AI Professional",
+        name: "Networking Certification",
         issuer: "Oracle Cloud Infrastructure",
         issuerShort: "Oracle",
         category: "cloud",
         year: "2025",
       },
       {
-        name: "Networking Certification",
+        name: "Generative AI Professional",
         issuer: "Oracle Cloud Infrastructure",
         issuerShort: "Oracle",
         category: "cloud",
         year: "2025",
+      },
+    ],
+  },
+  {
+    issuer: "Infosys Springboard",
+    issuerShort: "Infosys",
+    color: "#007CC3",
+    certs: [
+      {
+        name: "Artificial Intelligence Primer Certification",
+        issuer: "Infosys Springboard",
+        issuerShort: "Infosys",
+        category: "ai",
+        year: "2025",
+      },
+      {
+        name: "Principles of Generative AI Certification",
+        issuer: "Infosys Springboard",
+        issuerShort: "Infosys",
+        category: "ai",
+        year: "2025",
+      },
+      {
+        name: "OpenAI GPT-3 for Developers",
+        issuer: "Infosys Springboard",
+        issuerShort: "Infosys",
+        category: "ai",
+        year: "2025",
+      },
+      {
+        name: "Deep Learning for Developers",
+        issuer: "Infosys Springboard",
+        issuerShort: "Infosys",
+        category: "ai",
+        year: "2025",
+      },
+    ],
+  },
+  {
+    issuer: "NPTEL, IIT Kharagpur",
+    issuerShort: "NPTEL",
+    color: "#1C75BC",
+    certs: [
+      {
+        name: "DSA in Java",
+        issuer: "NPTEL, IIT Kharagpur",
+        issuerShort: "NPTEL",
+        category: "dsa",
+        year: "2024",
+      },
+      {
+        name: "Cloud Computing (Elite)",
+        issuer: "NPTEL, IIT Kharagpur",
+        issuerShort: "NPTEL",
+        category: "dsa",
+        year: "2024",
+      },
+      {
+        name: "Ethical Hacking",
+        issuer: "NPTEL, IIT Kharagpur",
+        issuerShort: "NPTEL",
+        category: "security",
+        year: "2024",
       },
     ],
   },
@@ -555,37 +649,9 @@ export const certificationGroups: CertificationGroup[] = [
         year: "2024",
       },
       {
-        name: "Security Operations Fundamentals",
+        name: "Security Operations Fundamentals (SecOps)",
         issuer: "Palo Alto Networks",
         issuerShort: "Palo Alto",
-        category: "security",
-        year: "2024",
-      },
-    ],
-  },
-  {
-    issuer: "NPTEL",
-    issuerShort: "NPTEL",
-    color: "#1C75BC",
-    certs: [
-      {
-        name: "Data Structures and Algorithms",
-        issuer: "NPTEL",
-        issuerShort: "NPTEL",
-        category: "dsa",
-        year: "2024",
-      },
-      {
-        name: "Cloud Computing",
-        issuer: "NPTEL",
-        issuerShort: "NPTEL",
-        category: "dsa",
-        year: "2024",
-      },
-      {
-        name: "Ethical Hacking",
-        issuer: "NPTEL",
-        issuerShort: "NPTEL",
         category: "security",
         year: "2024",
       },
@@ -602,6 +668,7 @@ export const certificationGroups: CertificationGroup[] = [
         issuerShort: "Ethical Byte",
         category: "security",
         year: "2024",
+        credentialId: "EBPPE12AMR25029",
       },
     ],
   },
@@ -611,35 +678,62 @@ export const certificationGroups: CertificationGroup[] = [
 export const certifications = certificationGroups.flatMap((g) => g.certs);
 
 export const achievements = [
-  { title: "First Prize Winner", detail: "Infineon Technologies Hackathon" },
-  { 
-    title: "Finalist", 
-    detail: "Punjab National Bank (PNB) Hackathon, for developing Q-Sentra, a Post-Quantum Cryptography (PQC) readiness assessment platform that analyzes publicly accessible certificates and exposed APIs to identify cryptographic risks, evaluate quantum-era security posture, and support migration toward quantum-resistant encryption frameworks." 
+  {
+    title: "First Prize Winner — Infineon Technologies Hackathon",
+    detail:
+      "First Prize Winner, DSA Track in 'Defend the Kingdom' (Jan 2026). Won among 10+ teams (40+ participants) by engineering a time-based simulation system using Dijkstra's Algorithm (evaluated against A*) with event-driven logic, resource-constraint handling, and XML input parsing.",
   },
-  { title: "Club Coordinator", detail: "AMIGOS Amrita" },
-  { title: "Published Research", detail: "ICPC2T 2026 Acceptance" },
-  { title: "Active Research", detail: "Quantum Error Mitigation on QaaS Platforms" },
+  {
+    title: "Club Coordinator — AMIGOS Amrita (Game Dev Club)",
+    detail:
+      "Club Coordinator at Amrita Vishwa Vidyapeetham (Nov 2023 – Nov 2025). Mentored members in Blender, Unity, and C# scripting; organized technical workshops and hackathons; coordinated BotBattleX 2025 under Amrita CyberNation (ACN 2025), a national-level design sprint with 50+ participants.",
+  },
+  {
+    title: "Published ML Research — IEEE Xplore",
+    detail:
+      "Published in IEEE Xplore at ICPC2T 2026, NIT Raipur for ensemble ML with XGBoost, LightGBM, and SHAP interpretability on clinical and lifestyle healthcare records (95.35% Accuracy, 0.948 ROC-AUC).",
+  },
+  {
+    title: "LeetCode & Competitive DSA Problem Solving",
+    detail:
+      "Solved 100+ problems on LeetCode across DSA, graphs, dynamic programming, trees, and greedy algorithms, with hands-on mastery in secure coding and OWASP Top 10 vulnerability remediation.",
+  },
+  {
+    title: "Finalist — Punjab National Bank (PNB) Hackathon",
+    detail:
+      "Finalist for developing Q-Sentra, a Post-Quantum Cryptography (PQC) readiness assessment platform that analyzes certificates and exposed APIs to identify cryptographic risks and evaluate quantum-era security posture.",
+  },
 ];
 
 export const githubUsername = "yeshwanthrajselvaraj";
 
 export const recruiterSummary = {
-  headline: "AI Research Engineer, Quantum Computing, Cloud Security",
+  headline: "AI Research Engineer · Cloud Security Researcher · QML & DevSecOps",
   highlights: [
-    "Quantum error mitigation research on commercial QaaS platforms",
-    "Cloud security research at Zepto Marketplace at production scale",
-    "Six research-grade engineering systems built",
-    "Published ML research accepted at ICPC2T 2026",
-    "Strong foundations in algorithms, systems, and competitive problem solving",
+    "eJPT (Junior Penetration Tester) certified with offensive & defensive security expertise",
+    "Cloud security research at Zepto Marketplace across AWS, Kubernetes (EKS), and Zero Trust",
+    "Peer-reviewed ML research published in IEEE Xplore (ICPC2T 2026, NIT Raipur)",
+    "Engineered 6 research-grade systems across AI, network forensics, dynamic malware analysis, and cloud security",
+    "First Prize Winner at Infineon Technologies Hackathon (DSA Track)",
   ],
   coreSkills: [
-    "Python", "PyTorch", "Reinforcement Learning", "Quantum Computing",
-    "Cloud Security", "Graph Neural Networks", "Dynamic Programming", "AWS",
+    "Python",
+    "Java",
+    "C++",
+    "Go",
+    "PyTorch",
+    "AWS & EKS",
+    "Docker & Kubernetes",
+    "FastAPI",
+    "VAPT & eJPT",
+    "OWASP ZAP",
+    "Zero Trust",
+    "MITRE ATT&CK",
   ],
 };
 
 export const heroHighlights = [
   { label: "Research Focus", value: "Quantum & AI Systems" },
-  { label: "Engineering", value: "Computer Engineering" },
-  { label: "Publication", value: "ICPC2T 2026" },
+  { label: "Engineering", value: "Cyber Security & Cloud" },
+  { label: "Publication", value: "IEEE Xplore (ICPC2T 2026)" },
 ];
