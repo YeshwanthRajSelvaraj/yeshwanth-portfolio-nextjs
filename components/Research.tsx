@@ -26,20 +26,20 @@ export default function Research() {
         </div>
 
         {/* Research Navigation Tabs */}
-        <div className="mt-10 flex flex-wrap items-center gap-2 border-b border-hairline pb-4">
+        <div className="mt-10 flex flex-wrap items-center gap-2.5 border-b border-hairline pb-4">
           <button
             type="button"
             onClick={() => setActiveTab("published")}
             className={`group inline-flex items-center gap-2 rounded-xl px-4 py-2.5 font-mono text-xs transition-all ${
               activeTab === "published"
-                ? "border border-ok/40 bg-ok/10 text-ok font-medium shadow-sm"
-                : "border border-hairline bg-panel/40 text-slate hover:border-ok/30 hover:text-parchment"
+                ? "border border-ok bg-ok/15 text-ok font-medium shadow-sm"
+                : "border border-hairline bg-panel/40 text-slate hover:border-ok/40 hover:text-parchment"
             }`}
           >
             <CheckCircle2 size={14} className={activeTab === "published" ? "text-ok" : "text-slatedim"} />
             <span>Published Paper (IEEE Xplore)</span>
-            <span className="rounded-full bg-ok/20 px-2 py-0.5 text-[0.62rem] text-ok font-semibold">
-              Live
+            <span className="rounded-full bg-ok/25 px-2 py-0.5 text-[0.62rem] text-ok font-bold">
+              Published
             </span>
           </button>
 
@@ -48,13 +48,13 @@ export default function Research() {
             onClick={() => setActiveTab("frontier")}
             className={`group inline-flex items-center gap-2 rounded-xl px-4 py-2.5 font-mono text-xs transition-all ${
               activeTab === "frontier"
-                ? "border border-signal/40 bg-signal/10 text-signal font-medium shadow-sm"
-                : "border border-hairline bg-panel/40 text-slate hover:border-signal/30 hover:text-parchment"
+                ? "border border-signal bg-signal/15 text-signal font-medium shadow-sm"
+                : "border border-hairline bg-panel/40 text-slate hover:border-signal/40 hover:text-parchment"
             }`}
           >
             <Clock size={14} className={activeTab === "frontier" ? "text-signal" : "text-slatedim"} />
             <span>Current Research Frontier (Quantum QaaS)</span>
-            <span className="rounded-full bg-signal/20 px-2 py-0.5 text-[0.62rem] text-signal font-semibold">
+            <span className="rounded-full bg-signal/25 px-2 py-0.5 text-[0.62rem] text-signal font-bold">
               Active
             </span>
           </button>
@@ -84,51 +84,64 @@ export default function Research() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -12 }}
                 transition={{ duration: 0.3 }}
-                className="premium-card relative overflow-hidden rounded-2xl border border-ok/30 bg-gradient-to-br from-panel/90 via-panel/60 to-ok/5 p-7 sm:p-9 shadow-lg"
+                className="premium-card relative overflow-hidden rounded-2xl border border-ok/40 bg-gradient-to-br from-panel/95 via-panel/70 to-ok/10 p-7 sm:p-9 shadow-xl"
               >
                 {/* Accent glow line */}
-                <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-ok/80 via-signal/60 to-transparent" />
+                <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-ok via-signal to-transparent" />
 
                 {/* Top Meta Bar */}
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    <span className="eyebrow text-ok font-semibold tracking-wider">
-                      {publication.label}
-                    </span>
-                    <span className="h-3 w-px bg-hairline" />
-                    <span className="flex items-center gap-1.5 font-mono text-xs text-ok font-medium">
-                      <CheckCircle2 size={13} className="shrink-0" />
-                      {publication.venue}
-                    </span>
-                  </div>
+                  <p className="eyebrow text-ok font-semibold tracking-wider">
+                    {publication.label}
+                  </p>
 
+                  {/* Direct IEEE Xplore Link Button in Header */}
                   {publication.link && (
                     <a
                       href={publication.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group inline-flex items-center gap-2 rounded-xl border border-ok/40 bg-ok/15 px-4 py-2 font-mono text-xs font-medium text-ok transition-all hover:border-ok hover:bg-ok/25 hover:shadow-md hover:text-parchment"
+                      className="group inline-flex items-center gap-2 rounded-xl border border-ok/50 bg-ok/20 px-4 py-2 font-mono text-xs font-semibold text-ok transition-all hover:border-ok hover:bg-ok hover:text-void hover:shadow-lg"
                     >
                       <BookOpen size={14} className="shrink-0" />
-                      <span>Open on IEEE Xplore</span>
+                      <span>[ IEEE Xplore ]</span>
                       <ExternalLink size={13} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </a>
                   )}
                 </div>
 
-                {/* Paper Title */}
-                <h3 className="mt-6 font-display text-xl font-semibold leading-snug text-parchment sm:text-2xl lg:text-[1.65rem]">
+                {/* Published Venue with direct inline IEEE Link */}
+                <div className="mt-4 flex flex-wrap items-center gap-2.5">
+                  <span className="flex items-center gap-1.5 font-mono text-xs text-ok font-medium">
+                    <CheckCircle2 size={14} className="text-ok shrink-0" />
+                    {publication.venue}
+                  </span>
+                  {publication.link && (
+                    <a
+                      href={publication.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 rounded-md border border-ok/40 bg-ok/10 px-2 py-0.5 font-mono text-[0.68rem] text-ok hover:bg-ok/25 transition"
+                    >
+                      [IEEE Xplore Document ↗]
+                    </a>
+                  )}
+                </div>
+
+                {/* Paper Title with clickable link */}
+                <h3 className="mt-5 font-display text-xl font-semibold leading-snug text-parchment sm:text-2xl lg:text-[1.65rem]">
                   {publication.link ? (
                     <a
                       href={publication.link}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="group inline-flex items-start gap-2 hover:text-signal transition-colors"
+                      title="Open full paper on IEEE Xplore"
                     >
                       <span>{publication.title}</span>
                       <ArrowUpRight
-                        size={20}
-                        className="mt-1 shrink-0 text-signal opacity-80 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:opacity-100"
+                        size={22}
+                        className="mt-1 shrink-0 text-ok transition-transform group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:text-signal"
                       />
                     </a>
                   ) : (
@@ -149,7 +162,7 @@ export default function Research() {
                       {publication.areas.map((area) => (
                         <span
                           key={area}
-                          className="rounded-lg border border-hairline bg-panel/70 px-3 py-1.5 text-xs text-slate transition-colors hover:border-signal/40 hover:text-parchment"
+                          className="rounded-lg border border-hairline bg-panel/80 px-3 py-1.5 text-xs text-slate transition-colors hover:border-signal/40 hover:text-parchment"
                         >
                           {area}
                         </span>
@@ -164,7 +177,7 @@ export default function Research() {
                     {publication.metrics.map((metric) => (
                       <div
                         key={metric.label}
-                        className="rounded-xl border border-hairline/80 bg-panel/50 p-4 transition-all hover:border-ok/30"
+                        className="rounded-xl border border-hairline/80 bg-panel/60 p-4 transition-all hover:border-ok/40"
                       >
                         <p className="font-display text-2xl font-bold text-parchment">{metric.value}</p>
                         <p className="mt-1 font-mono text-[0.65rem] uppercase tracking-wider text-slatedim">
@@ -175,20 +188,23 @@ export default function Research() {
                   </div>
                 )}
 
-                {/* Direct Document Footer Bar */}
+                {/* Direct Full IEEE Link Box */}
                 {publication.link && (
-                  <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-hairline/70 bg-panel/40 px-4 py-3 text-xs text-slate">
-                    <span className="font-mono text-[0.7rem] text-slatedim">
-                      IEEE Document ID: <strong className="text-parchment font-mono">{publication.documentId || "11646411"}</strong>
-                    </span>
+                  <div className="mt-7 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-ok/30 bg-ok/5 px-5 py-3.5 text-xs">
+                    <div className="flex items-center gap-2 text-slate">
+                      <BookOpen size={15} className="text-ok shrink-0" />
+                      <span>
+                        Official IEEE Xplore Document (ID: <strong className="font-mono text-parchment">{publication.documentId || "11646411"}</strong>)
+                      </span>
+                    </div>
                     <a
                       href={publication.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 font-mono text-xs text-ok hover:underline"
+                      className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-ok hover:text-parchment hover:underline transition"
                     >
-                      <span>ieeexplore.ieee.org/document/11646411</span>
-                      <ExternalLink size={12} />
+                      <span>https://ieeexplore.ieee.org/document/11646411</span>
+                      <ExternalLink size={13} />
                     </a>
                   </div>
                 )}
@@ -231,7 +247,7 @@ export default function Research() {
                       {activeResearch.areas.map((area) => (
                         <span
                           key={area}
-                          className="rounded-lg border border-hairline bg-panel/70 px-3 py-1.5 text-xs text-slate transition-colors hover:border-signal/40 hover:text-parchment"
+                          className="rounded-lg border border-hairline bg-panel/80 px-3 py-1.5 text-xs text-slate transition-colors hover:border-signal/40 hover:text-parchment"
                         >
                           {area}
                         </span>
