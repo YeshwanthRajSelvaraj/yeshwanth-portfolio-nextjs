@@ -119,18 +119,6 @@ export const education = {
 
 export const experience = [
   {
-    role: "Cloud Security Research Engineer",
-    org: "Zepto Marketplace Private Limited",
-    period: "06/2026 – 08/2026",
-    mode: "Bengaluru, Karnataka, India (On-site)",
-    points: [
-      "Researching and analyzing cloud security architectures across AWS, Kubernetes (EKS), and cloud-native environments, with a focus on Zero Trust and defense-in-depth security models.",
-      "Conducting threat modeling, vulnerability assessments, and attack surface analysis to identify and mitigate risks across cloud infrastructure and containerized applications.",
-      "Evaluating IAM frameworks, VPC security configurations, WAF policies, and Kubernetes security controls to strengthen enterprise security posture.",
-      "Investigating security automation, cloud threat detection, and incident response strategies, gaining hands-on exposure to modern cloud security operations and risk management practices.",
-    ],
-  },
-  {
     role: "AI & Cloud Services Intern",
     org: "VINSINFO",
     period: "02/2026 – 05/2026",
@@ -158,7 +146,6 @@ export const careerTimeline = [
   { year: "2023", title: "Started B.Tech CSE (Cyber Security)", org: "Amrita Vishwa Vidyapeetham", type: "education" },
   { year: "2025", title: "Software Development Intern", org: "Goklyn Pvt. Ltd.", type: "internship" },
   { year: "2026", title: "AI & Cloud Services Intern", org: "VINSINFO", type: "internship" },
-  { year: "2026", title: "Cloud Security Research Engineer", org: "Zepto Marketplace", type: "research" },
   { year: "2026", title: "Published Research in IEEE Xplore", org: "ICPC2T 2026, NIT Raipur", type: "research" },
 ];
 
@@ -473,7 +460,7 @@ export const skills = {
 export const engineeringImpact = {
   projectsBuilt: 6,
   researchPapers: 2,
-  internships: 3,
+  internships: 2,
   certifications: 22,
 };
 
@@ -755,7 +742,7 @@ export const recruiterSummary = {
   headline: "AI Research Engineer · Cloud Security Researcher · QML & DevSecOps",
   highlights: [
     "eJPT (Junior Penetration Tester) certified with offensive & defensive security expertise",
-    "Cloud security research at Zepto Marketplace across AWS, Kubernetes (EKS), and Zero Trust",
+    "Cloud security & DevOps engineering experience with AWS (EKS, VPC, IAM, WAF), Docker, and Terraform",
     "Peer-reviewed ML research published in IEEE Xplore (ICPC2T 2026, NIT Raipur)",
     "Engineered 6 research-grade systems across AI, network forensics, dynamic malware analysis, and cloud security",
     "First Prize Winner at Infineon Technologies Hackathon (DSA Track)",
