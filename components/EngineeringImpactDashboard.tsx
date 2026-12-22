@@ -5,7 +5,7 @@ import { Award, Briefcase, FlaskConical, FolderKanban } from "lucide-react";
 import { engineeringImpact, expertiseAreas } from "@/lib/data";
 
 const impactStats = [
-  { icon: FolderKanban, label: "Projects Built", value: engineeringImpact.projectsBuilt },
+  { icon: FolderKanban, label: "Interactive Demos", value: engineeringImpact.projectsBuilt },
   { icon: FlaskConical, label: "Research Papers", value: engineeringImpact.researchPapers },
   { icon: Briefcase, label: "Internships", value: engineeringImpact.internships },
   { icon: Award, label: "Certifications", value: engineeringImpact.certifications },

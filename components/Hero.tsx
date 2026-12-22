@@ -90,9 +90,7 @@ export default function Hero() {
             transition={{ delay: 0.6 }}
             className="section-subheading mt-7 max-w-2xl text-balance"
           >
-            Building learning systems for adversarial and quantum environments, from error
-            mitigation on commercial QaaS platforms to autonomous security assessment and
-            multi-cloud forensics.
+            I build search engines, distributed services and ML infrastructure. Explore my work through six interactive demos, from repairing a stale replica to tuning inference latency.
           </motion.p>
 
           <motion.div
@@ -105,10 +103,10 @@ export default function Hero() {
             <motion.a
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.98 }}
-              href="#research"
+              href="#projects"
               className="group inline-flex items-center gap-2 border hairline bg-panel/40 px-6 py-4 font-mono text-xs uppercase tracking-[0.16em] text-parchment hover:border-signal"
             >
-              View research
+              Explore six demos
               <ArrowUpRight
                 size={15}
                 className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"

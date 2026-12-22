@@ -1,5 +1,6 @@
 "use client";
 
+import Systems from "./Systems";
 import { useRef } from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { ArrowUpRight, Github } from "lucide-react";
@@ -134,13 +135,14 @@ export default function Projects() {
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow">05 · Selected systems</p>
-            <h2 className="section-heading mt-4">Engineering intelligence.</h2>
+            <h2 className="section-heading mt-4">Systems in action</h2>
           </div>
           <p className="section-subheading max-w-sm">
-            Research prototypes designed as systems: observable, adversarially tested, and built
-            around measurable outcomes.
+            Explore six interactive demos. Each result links to the code, test conditions and instructions for reproducing it locally.
           </p>
         </div>
+        <Systems />
+        <h2 className="mt-24 font-display text-3xl font-semibold text-parchment">More research projects</h2>
         <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2">
           {projects.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />

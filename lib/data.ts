@@ -741,6 +741,7 @@ export const githubUsername = "yeshwanthrajselvaraj";
 export const recruiterSummary = {
   headline: "AI Research Engineer · Cloud Security Researcher · QML & DevSecOps",
   highlights: [
+    "Built six interactive systems demos with reproducible benchmarks, including vector search in Rust and replicated storage in Go.",
     "eJPT (Junior Penetration Tester) certified with offensive & defensive security expertise",
     "Cloud security & DevOps engineering experience with AWS (EKS, VPC, IAM, WAF), Docker, and Terraform",
     "Peer-reviewed ML research published in IEEE Xplore (ICPC2T 2026, NIT Raipur)",
