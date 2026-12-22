@@ -66,7 +66,8 @@ yeshwanth-portfolio-nextjs/
 │   ├── Education.tsx        # Academic timeline (B.Tech & HSSC)
 │   ├── Experience.tsx       # Professional experience cards
 │   ├── Research.tsx         # Active research & publications
-│   ├── Projects.tsx         # Engineering project showcase
+│   ├── Projects.tsx         # Systems and research projects
+│   ├── Systems.tsx          # Six demos, measurements and source links
 │   ├── Skills.tsx           # Technical skill grid
 │   ├── Certifications.tsx   # Grouped certification display (18 certs)
 │   ├── Achievements.tsx     # Awards & recognitions
@@ -75,7 +76,7 @@ yeshwanth-portfolio-nextjs/
 │   ├── AppEffects.tsx       # Canvas particles, scroll bar, cursor aura
 │   ├── ProfilePortrait.tsx  # Animated portrait with glow effects
 │   ├── RecruiterMode.tsx    # Quick-view professional summary
-│   ├── GithubStats.tsx      # Live GitHub API stats
+│   ├── GithubStats.tsx      # Optional GitHub stats (not mounted on the homepage)
 │   ├── EngineeringImpactDashboard.tsx  # Impact metrics visualization
 │   ├── TechnicalCapabilitiesMap.tsx    # Interactive skill graph
 │   ├── ThemeToggle.tsx      # Dark/light mode switch
@@ -87,7 +88,7 @@ yeshwanth-portfolio-nextjs/
 │       ├── ResumeButton.tsx       # Download resume CTA
 │       └── SocialLink.tsx         # Social icon with tooltip
 ├── lib/
-│   └── data.ts              # All portfolio data, types, and constants
+│   └── data.ts              # Profile data, types and research projects
 ├── public/
 │   ├── images/              # Profile photos
 │   └── resume.pdf           # Downloadable resume
@@ -131,7 +132,7 @@ The portfolio uses a carefully crafted design system with CSS custom properties:
 
 ### Prerequisites
 
-- **Node.js** ≥ 18.17
+- **Node.js** ≥ 18.18
 - **npm** ≥ 9
 
 ### Installation
@@ -144,13 +145,19 @@ git clone https://github.com/YeshwanthRajSelvaraj/yeshwanth-portfolio-nextjs.git
 cd yeshwanth-portfolio-nextjs
 
 # Install dependencies
-npm install
+npm ci
 
 # Start development server
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
+
+### Verify the project showcase
+
+Open [the Projects section](http://localhost:3000/#projects) and check the six demo, benchmark and source links. `app/page.tsx` loads `Projects.tsx`, which renders `Systems.tsx` before the research cards from `lib/data.ts`. Update the six measurements in `components/Systems.tsx` when their linked benchmarks change.
+
+The initial build fetches fonts through `next/font/google`. No API key is required to render the homepage. The contact form opens the visitor's mail client via `mailto:`.
 
 ### Build for Production
 
