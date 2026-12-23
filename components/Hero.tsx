@@ -30,7 +30,7 @@ export default function Hero() {
       <div className="aurora -right-20 top-10 opacity-80" aria-hidden="true" />
       <div className="pointer-events-none absolute inset-0 bg-grid bg-[size:64px_64px] opacity-20 [mask-image:radial-gradient(ellipse_at_75%_30%,black,transparent_70%)]" />
 
-      <div className="relative mx-auto grid w-full max-w-[82rem] items-center gap-12 xl:grid-cols-[1.08fr_.92fr]">
+      <div className="relative mx-auto grid w-full max-w-[82rem] items-center gap-10 lg:grid-cols-[1.15fr_.85fr] lg:gap-12">
         <div className="relative z-10 py-6">
           <motion.p
             initial={{ opacity: 0, y: 10 }}
@@ -122,11 +122,11 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        <div className="relative">
+        <div className="relative flex flex-col items-center lg:items-end">
           <ProfilePortrait />
-          <div className="relative mt-10 grid grid-cols-3 gap-6 px-2 sm:px-4">
+          <div className="relative mt-8 grid w-full max-w-[24rem] grid-cols-3 gap-4 px-2 sm:px-0 lg:max-w-[22rem]">
             {heroHighlights.map((item, i) => (
-              <div key={item.label} className={`flex flex-col gap-1.5 ${i !== 0 ? 'border-l border-hairline pl-6' : ''}`}>
+              <div key={item.label} className={`flex flex-col gap-1.5 ${i !== 0 ? 'border-l border-hairline pl-4' : ''}`}>
                 <p className="font-mono text-[0.6rem] font-medium tracking-[0.1em] uppercase text-slatedim">{item.label}</p>
                 <p className="font-display text-[0.95rem] font-semibold text-parchment leading-[1.2]">{item.value}</p>
               </div>

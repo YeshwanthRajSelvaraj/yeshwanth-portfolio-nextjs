@@ -13,7 +13,7 @@ export default function ProfilePortrait() {
       initial={{ opacity: 0, scale: 0.98 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.8, delay: 0.2 }}
-      className="portrait-frame relative mx-auto w-full max-w-[32rem] self-end"
+      className="portrait-frame relative mx-auto w-full max-w-[16.5rem] sm:max-w-[18.5rem] lg:ml-auto lg:mr-0 lg:max-w-[21rem]"
     >
       <div className="portrait-spotlight portrait-spotlight-subtle" aria-hidden="true" />
       <div className="portrait-glow-border portrait-glow-subtle" aria-hidden="true" />
@@ -21,17 +21,17 @@ export default function ProfilePortrait() {
       <div className="portrait-depth relative z-[1] p-[2px]">
         <div className="portrait-inner portrait-inner-fit">
           {!imgError ? (
-            <div className="relative aspect-[4/5] w-full overflow-hidden bg-panel">
+            <div className="relative aspect-[4/4.6] w-full overflow-hidden bg-panel">
               <Image
                 src="/images/yeshwanth-original.jpeg"
                 alt="Yeshwanth Raj Selvaraj, AI Research Engineer"
                 fill
                 priority
                 quality={95}
-                sizes="(max-width: 768px) 92vw, 42vw"
+                sizes="(max-width: 768px) 280px, 336px"
                 onError={() => setImgError(true)}
                 className="portrait-image object-cover"
-                style={{ objectPosition: "center 22%" }}
+                style={{ objectPosition: "center 15%" }}
               />
             </div>
           ) : (
