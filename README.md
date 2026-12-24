@@ -232,3 +232,7 @@ This project is open source and available under the [MIT License](LICENSE).
 <p align="center">
   <sub>Built with ❤️ by Yeshwanth Raj Selvaraj</sub>
 </p>
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
