@@ -28,7 +28,7 @@
 
 ## 🌐 Live Site
 
-> **[yeshwanth-portfolio-nextjs.vercel.app](https://yeshwanth-portfolio-nextjs.vercel.app)**
+> **[yeshwanthrajs.is-a.dev](https://yeshwanthrajs.is-a.dev/)**
 
 ---
 
